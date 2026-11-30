@@ -1,9 +1,0 @@
-{
-  "client_id": "https://shonns.github.io/samokat-mcp-client/client-v4.json",
-  "client_name": "Qwen Code MCP Client",
-  "client_uri": "https://shonns.github.io/samokat-mcp-client/",
-  "redirect_uris": ["http://localhost:7777/oauth/callback"],
-  "grant_types": ["authorization_code", "refresh_token"],
-  "response_types": ["code"],
-  "token_endpoint_auth_method": "none"
-}
